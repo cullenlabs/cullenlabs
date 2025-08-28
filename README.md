@@ -18,7 +18,7 @@
   <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,cs,dotnet,java" />
   <br>
   <!-- Frameworks -->
-  <img src="https://skillicons.dev/icons?i=react,angular,nodejs,express,flutter" />
+  <img src="https://skillicons.dev/icons?i=react,angular,nodejs,vuejs,flutter" />
   <br>
   <!-- Tools -->
   <img src="https://skillicons.dev/icons?i=docker,git,github,gitlab,mysql,postgres,firebase" />
