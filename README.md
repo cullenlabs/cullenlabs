@@ -30,12 +30,12 @@
 <table>
   <tr>
     <td align="center" width="50%">
-      <a href="https://github.com/yourusername/project1">
+      <a href="https://github.com/cullenlabs/FileShare">
         <img src="https://github-readme-stats.vercel.app/api/pin/?username=yourusername&repo=project1&theme=tokyonight" />
       </a>
     </td>
     <td align="center" width="50%">
-      <a href="https://github.com/yourusername/project2">
+      <a href="https://github.com/cullenlabs/gpt-telegram">
         <img src="https://github-readme-stats.vercel.app/api/pin/?username=yourusername&repo=project2&theme=tokyonight" />
       </a>
     </td>
@@ -46,18 +46,18 @@
 
 ## 📊 GitHub Stats
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=tokyonight" alt="GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yourusername&layout=compact&theme=tokyonight" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=cullenlabs&show_icons=true&theme=tokyonight" alt="GitHub Stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cullenlabs&layout=compact&theme=tokyonight" height="165" />
 </p>
 
 ---
 
 ## 📬 Connect with Me
 <p align="center">
-  <a href="https://linkedin.com/in/yourusername"><img src="https://skillicons.dev/icons?i=linkedin" /></a>
-  <a href="https://twitter.com/yourusername"><img src="https://skillicons.dev/icons?i=twitter" /></a>
-  <a href="mailto:your@email.com"><img src="https://skillicons.dev/icons?i=gmail" /></a>
+  <a href="https://linkedin.com/in/dino-macu-cule"><img src="https://skillicons.dev/icons?i=linkedin" /></a>
+  <a href="https://twitter.com/dinoleemac"><img src="https://skillicons.dev/icons?i=twitter" /></a>
+  <a href="mailto:dinoleemacucule@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" /></a>
 </p>
 
 ---
-⭐️ From [Your Name](https://github.com/yourusername)
+⭐️ From Ricardino Macucule(https://github.com/cullenlabs)
